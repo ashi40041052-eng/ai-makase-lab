@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PR 表記チェッカー | AI まかせ実験室</title>
+<meta name="description" content="アフィリエイトの投稿文を貼ると、PR 表記と媒体ごとの決まりをブラウザの中だけで調べます。">
+<link rel="canonical" href="https://ashi40041052-eng.github.io/ai-makase-lab/checker/">
+<link rel="stylesheet" href="/ai-makase-lab/style.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="site-name" href="/ai-makase-lab/">AI まかせ実験室</a>
+<nav><a href="/ai-makase-lab/">記事</a><a href="/ai-makase-lab/checker/">PR 表記チェッカー</a></nav>
+</div></header>
+<p class="ad-notice">このサイトはアフィリエイト広告を利用しています。</p>
+<main class="wrap">
+<h1>PR 表記チェッカー</h1>
+<p>SNS やブログに出す前の文を貼ってください。PR の書き方、返信での宣伝、ハッシュタグの数、言い過ぎの語、長さを、ASP と各媒体の公式の決まりに照らして調べます。</p>
+<p class="privacy-note">貼った文はこのブラウザの中だけで調べます。どこにも送らず、保存もしません。</p>
+
+<form id="checker" class="checker" onsubmit="return false">
+<label for="media">媒体</label>
+<select id="media" name="media">
+<option>X</option><option>Threads</option><option>note</option><option>ブログ</option>
+<option>Instagram</option><option>TikTok</option><option>YouTube</option><option>Pinterest</option>
+</select>
+
+<fieldset>
+<legend>広告の投稿か</legend>
+<label class="inline"><input type="radio" name="ad" value="yes" checked> 広告の投稿(アフィリエイトのリンクを置く)</label>
+<label class="inline"><input type="radio" name="ad" value="no"> 広告ではない</label>
+</fieldset>
+
+<label for="body">投稿文</label>
+<textarea id="body" name="body" rows="9" placeholder="#PR&#10;1か月使った感想を書きます。"></textarea>
+<p id="size" class="meta"></p>
+</form>
+
+<section id="result" aria-live="polite">
+<h2>結果</h2>
+<p id="summary"></p>
+<div id="groups"></div>
+</section>
+
+<section class="checker-note">
+<h2>このチェッカーについて</h2>
+<p>決まりは、A8.net の各媒体のガイド、X・楽天・TikTok・YouTube・Pinterest の公式のページ、消費者庁の Q&amp;A から取りました。各項目の下に出典へのリンクがあります。ここで何も出なくても、案件ごとの決まりは ASP の管理画面で確かめてください。</p>
+<p>X の長さは、全角を 2、半角を 1、URL を 23 と数えます。無料のアカウントの上限 280 を目安にしています。</p>
+</section>
+
+<script src="/ai-makase-lab/checker/rules.js"></script>
+<script src="/ai-makase-lab/checker/app.js"></script>
+
+</main>
+<footer class="site-footer"><div class="wrap">
+<a href="/ai-makase-lab/about/">運営者情報</a><a href="/ai-makase-lab/privacy/">プライバシーポリシー</a>
+<p>AI まかせ実験室</p>
+</div></footer>
+</body>
+</html>
